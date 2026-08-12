@@ -1,0 +1,15 @@
+site_name: Awesome SaaS Management
+site_description: Free SaaS inventory templates, subscription audit guides, and renewal management resources.
+site_url: https://awesome-saas-management.readthedocs.io/
+repo_url: https://github.com/Cech1337/awesome-saas-management
+repo_name: Cech1337/awesome-saas-management
+
+theme:
+  name: readthedocs
+
+nav:
+  - Home: index.md
+  - SaaS Audit Workflow: saas-audit.md
+  - Subscription Discovery: subscription-discovery.md
+  - Tool Categories: tools.md
+  - Renewal Resources: cancellation-and-renewal-resources.md
