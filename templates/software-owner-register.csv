@@ -1,0 +1,4 @@
+tool_name,primary_owner,backup_owner,department,approval_owner,admin_url,billing_contact,security_contact,last_owner_review,notes
+Example Project Tool,Jane Doe,Sam Lee,Operations,Finance Lead,https://example.com/admin,billing@example.com,security@example.com,2026-08-12,Primary owner approves renewal
+Example Design Tool,Alex Smith,Jane Doe,Marketing,Marketing Lead,https://example.com/admin,billing@example.com,security@example.com,2026-08-12,Check unused editor seats quarterly
+

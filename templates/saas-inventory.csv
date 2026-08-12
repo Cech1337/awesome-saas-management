@@ -1,0 +1,4 @@
+name,vendor,category,owner,department,monthly_cost,currency,billing_cycle,next_renewal,payment_method,status,invoice_url,cancellation_url,contract_url,notes,last_reviewed
+Example Project Tool,Example Vendor,Project management,Jane Doe,Operations,29,USD,monthly,2026-09-15,Company card,active,https://example.com/invoice,https://example.com/cancel,,Review seat usage before renewal,2026-08-12
+Example Design Tool,Example Design Inc,Design,Alex Smith,Marketing,240,USD,annual,2027-01-20,Invoice,active,,,https://example.com/contract,Annual plan paid upfront,2026-08-12
+
